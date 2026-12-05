@@ -4,5 +4,5 @@
 Building production AI systems — Hybrid RAG, MCP tools, Voice Agents, and Eval harnesses.
 
 - **Stack:** Python · TypeScript · FastAPI · Docker · PostgreSQL / pgvector · MCP · pytest
-- **Website:** [mahimurrahman.com](https://mahimurrahman.com)
+- **Website:** [mahimurrahman.com](https://mahimurrahman.me)
 - **X:** [@MAHIMURRAHMAN01](https://x.com/MAHIMURRAHMAN01)
